@@ -48,12 +48,15 @@ iframe{display:block;width:100%;height:72vh;min-height:540px;border:0;background
 @media(min-width:900px){.app{min-height:420px}.modes{max-width:460px;margin:0 auto 24px}#viewer{margin-top:30px}}
 @media(max-width:699px){body{display:block;padding:12px 10px}.app{max-width:100%;border-radius:22px}.content{padding:22px 14px 26px}.icon{width:48px;height:48px;margin-bottom:12px}header{margin-bottom:20px}h1{font-size:22px}.row{grid-template-columns:minmax(0,1fr);gap:18px}.hint{margin-top:18px}.monitor-frame{width:100%;}.monitor-frame iframe{position:absolute;top:0;left:0;width:1100px;height:900px;min-height:0;transform-origin:top left;max-width:none}.monitor-frame{height:610px;touch-action:pan-x pan-y}.monitor-inner{position:relative;min-width:0}#viewer{margin-top:18px}}
 @media(min-width:700px) and (max-width:899px){.app{max-width:100%}}
+
+.private-nav{text-align:right;margin:0 0 15px}.private-nav a{display:inline-block;padding:12px 18px;border-radius:12px;background:#0f172a;color:#fff;text-decoration:none;font-weight:700;font-size:14px}.private-nav a:focus-visible{outline:3px solid #e32029;outline-offset:3px}@media(max-width:699px){.private-nav{text-align:center}.private-nav a{display:block}}
 </style>
 </head>
 <body>
 <main class="app">
 <div class="accent"></div>
 <div class="content">
+<nav class="private-nav"><a href="login.html">🔐 Area riservata</a></nav>
 <header><div class="icon"><i class="fa-solid fa-train" aria-hidden="true"></i></div><h1>Tabellone stazioni RFI</h1><p>Tutte le stazioni in un unico elenco alfabetico, senza filtri territoriali.</p></header>
 <section aria-label="Tipo di monitor"><div class="modes"><button id="dep" class="mode active" type="button">Partenze</button><button id="arr" class="mode" type="button">Arrivi</button></div></section>
 <section id="search-section"><div class="row"><div><label for="search">Cerca una stazione</label><div class="search-wrap"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="search" type="search" placeholder="Cerca una stazione"></div></div><div><label for="station">Stazione <span class="count" id="count" aria-label="Numero stazioni"></span></label><select id="station"><option value="">Seleziona la stazione</option></select></div></div><p class="hint"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span>L'elenco è ordinato dalla A alla Z. La ricerca restringe immediatamente le voci disponibili.</span></p></section>
